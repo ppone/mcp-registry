@@ -1,0 +1,24 @@
+name: kaizen
+image: mcp/kaizen
+type: server
+meta:
+  category: database
+  tags:
+    - kaizen
+    - database
+    - postgresql
+    - mysql
+    - multi-tenant
+about:
+  title: Kaizen
+  description: Query multi-tenant PostgreSQL and MySQL databases in plain English with AST-checked tenant isolation, tenant-only token mode, and VPC SQL-only execution.
+  icon: https://avatars.githubusercontent.com/u/253845187?v=4
+source:
+  project: https://github.com/kaizen-ai-systems/mcp-server
+  commit: 13b50d62e6562f4d8c312e0a383a4bd17bef029a
+config:
+  description: Configure authentication for the Kaizen MCP server (platform API key or short-lived kzt_v1. tenant token)
+  secrets:
+    - name: kaizen.api_key
+      env: KAIZEN_API_KEY
+      example: YOUR_KAIZEN_API_KEY
